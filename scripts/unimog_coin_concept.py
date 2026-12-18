@@ -102,25 +102,26 @@ def build_body() -> trimesh.Trimesh:
     return trimesh.boolean.union([body, *coin_grip_nubs()], engine="manifold")
 
 
-def build_relief(body: trimesh.Trimesh) -> trimesh.Trimesh:
-    build = ROOT / "build"
-    build.mkdir(exist_ok=True)
-    with tempfile.TemporaryDirectory(prefix="unimog-blender-", dir=build) as temp:
-        export = Path(temp) / "relief.stl"
-        checkpoint = build / "unimog-relief.blend"
-        cmd = [str(BLENDER), "--background", "--python", str(ROOT / "scripts" / "blender_unimog_relief.py"),
-               "--", "--mesh", str(export), "--checkpoint", str(checkpoint)]
-        result = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
-        if result.returncode or not export.is_file():
-            raise RuntimeError(f"Blender relief export failed:\n{result.stdout}\n{result.stderr}")
-        details = trimesh.load_mesh(export)
-        components = details.split(only_watertight=False)
-        if not components or any(not item.is_watertight for item in components):
-            raise ValueError("Blender exported missing or open relief strokes")
-        relief = trimesh.boolean.union([body, *components], engine="manifold")
-        opening = cylinder(OPENER_WINDOW_DIAMETER / 2, 4,
-                           (*OPENER_WINDOW_CENTER, BODY_THICKNESS))
-        return trimesh.boolean.difference([relief, opening], engine="manifold")
+def build_relief(body: trimesh.Trimesh, *, details: trimesh.Trimesh | None = None) -> trimesh.Trimesh:
+    if details is None:
+        build = ROOT / "build"
+        build.mkdir(exist_ok=True)
+        with tempfile.TemporaryDirectory(prefix="unimog-blender-", dir=build) as temp:
+            export = Path(temp) / "relief.stl"
+            checkpoint = build / "unimog-relief.blend"
+            cmd = [str(BLENDER), "--background", "--python", str(ROOT / "scripts" / "blender_unimog_relief.py"),
+                   "--", "--mesh", str(export), "--checkpoint", str(checkpoint)]
+            result = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
+            if result.returncode or not export.is_file():
+                raise RuntimeError(f"Blender relief export failed:\n{result.stdout}\n{result.stderr}")
+            details = trimesh.load_mesh(export)
+    components = details.split(only_watertight=False)
+    if not components or any(not item.is_watertight for item in components):
+        raise ValueError("Blender exported missing or open relief strokes")
+    relief = trimesh.boolean.union([body, *components], engine="manifold")
+    opening = cylinder(OPENER_WINDOW_DIAMETER / 2, 4,
+                       (*OPENER_WINDOW_CENTER, BODY_THICKNESS))
+    return trimesh.boolean.difference([relief, opening], engine="manifold")
 
 
 def validate(mesh: trimesh.Trimesh) -> None:

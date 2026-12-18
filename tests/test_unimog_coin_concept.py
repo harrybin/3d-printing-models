@@ -1,6 +1,10 @@
+import gzip
+import hashlib
+import io
 import sys
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 import trimesh
@@ -17,7 +21,14 @@ class CoinConceptTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.body = model.build_body()
-        cls.relief = model.build_relief(cls.body)
+        source = (model.ROOT / "scripts" / "blender_unimog_relief.py").read_bytes()
+        source_hash = hashlib.sha256(source.replace(b"\r\n", b"\n")).hexdigest()
+        if source_hash != "902a5a28a25e31fbee136e76982b3e5ff6031ffaeb04a67517f3f4dc7ef4ea24":
+            raise AssertionError("Blender relief source changed; regenerate the regression fixture")
+        fixture = model.ROOT / "assets" / "unimog-relief-test.stl.gz"
+        details = trimesh.load_mesh(io.BytesIO(gzip.decompress(fixture.read_bytes())), file_type="stl")
+        with patch.object(model.subprocess, "run", side_effect=AssertionError("Blender must not run in CI")):
+            cls.relief = model.build_relief(cls.body, details=details)
 
     def test_one_watertight_body_fits_bed(self):
         model.validate(self.relief)

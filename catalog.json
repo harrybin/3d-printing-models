@@ -18,6 +18,7 @@
       "docs": [
         "docs/unimog-coin-concept.md",
         "assets/unimog-relief.blend",
+        "assets/unimog-relief-test.stl.gz",
         "scripts/blender_unimog_relief.py",
         "scripts/render_unimog_coin_concept.py",
         "docs/images/unimog-coin-concept-print-plate-1-supports.png",

@@ -63,6 +63,21 @@ checkpoint. The subsequent round-opening reference (new contact-sheet tile 00,
 session only) establishes the visible round opening; its slot is placed inside
 that opening as requested, not on the outside of the truck.
 
+The regression tests use `assets/unimog-relief-test.stl.gz`, a compressed
+Blender 5.2.2 export of the generated relief strokes, so CI does not require
+Blender. They check the normalized source hash before using the fixture; they
+still rebuild the body and perform the same relief booleans and geometry probes.
+Regenerate the fixture with Blender after changing the relief script, and update
+the normalized SHA-256 in `tests/test_unimog_coin_concept.py`:
+
+```powershell
+& 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe' --background --python scripts\blender_unimog_relief.py -- --mesh build\unimog-test-relief.stl --checkpoint build\unimog-test-relief.blend
+.\.venv\Scripts\python.exe -c "import gzip,hashlib; from pathlib import Path; Path('assets/unimog-relief-test.stl.gz').write_bytes(gzip.compress(Path('build/unimog-test-relief.stl').read_bytes(),mtime=0)); print(hashlib.sha256(Path('scripts/blender_unimog_relief.py').read_bytes().replace(b'\r\n',b'\n')).hexdigest())"
+```
+
+The fixture does not test Blender execution itself; normal model generation
+still exports directly from Blender.
+
 ## Slice evidence and remaining blockers
 
 OrcaSlicer 2.5.3 sliced both plates with the Anycubic Kobra S1 0.4 mm machine,
