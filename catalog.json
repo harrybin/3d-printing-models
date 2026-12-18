@@ -67,37 +67,37 @@
         },
         {
           "object_id": "10",
-          "object_name": "Probe 2.4 mm - Vorderseite - 1 Kerbe(n)",
+          "object_name": "Fit sample 2.4 mm - Front - 1 notch",
           "layer_height_mm": 0.2,
           "reason": "Preserve the user-saved per-object layer-height setting in the original fit-coupon project."
         },
         {
           "object_id": "14",
-          "object_name": "Probe 2.5 mm - Vorderseite - 2 Kerbe(n)",
+          "object_name": "Fit sample 2.5 mm - Front - 2 notches",
           "layer_height_mm": 0.2,
           "reason": "Preserve the user-saved per-object layer-height setting in the original fit-coupon project."
         },
         {
           "object_id": "18",
-          "object_name": "Probe 2.6 mm - Vorderseite - 3 Kerbe(n)",
+          "object_name": "Fit sample 2.6 mm - Front - 3 notches",
           "layer_height_mm": 0.2,
           "reason": "Preserve the user-saved per-object layer-height setting in the original fit-coupon project."
         },
         {
           "object_id": "8",
-          "object_name": "Probe 2.4 mm - Rueckseite - 1 Kerbe(n)",
+          "object_name": "Fit sample 2.4 mm - Back - 1 notch",
           "layer_height_mm": 0.2,
           "reason": "Preserve the user-saved per-object layer-height setting in the original fit-coupon project."
         },
         {
           "object_id": "12",
-          "object_name": "Probe 2.5 mm - Rueckseite - 2 Kerbe(n)",
+          "object_name": "Fit sample 2.5 mm - Back - 2 notches",
           "layer_height_mm": 0.2,
           "reason": "Preserve the user-saved per-object layer-height setting in the original fit-coupon project."
         },
         {
           "object_id": "16",
-          "object_name": "Probe 2.6 mm - Rueckseite - 3 Kerbe(n)",
+          "object_name": "Fit sample 2.6 mm - Back - 3 notches",
           "layer_height_mm": 0.2,
           "reason": "Preserve the user-saved per-object layer-height setting in the original fit-coupon project."
         }
@@ -206,6 +206,9 @@
         "docs/terraforming-mars-tableau-179mm-laminate-centered-blocks-validation.json",
         "docs/terraforming-mars-tableau-179mm-laminate-centered-blocks-photo-validation.json",
         "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-preview.png",
+        "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-plate-1-supports.png",
+        "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-plate-2-supports.png",
+        "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-plate-3-supports.png",
         "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-local-reliefs.png",
         "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-window5-to6-web-closeup.png",
         "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-ramp-section.png",
@@ -220,7 +223,7 @@
         "docs/images/terraforming-mars-tableau-179mm-laminate-centered-blocks-photo-lower-right-closeup.png"
       ],
       "license": "Derived from user-provided 3MF; original design and license are unspecified, and the repository MIT license does not apply to model contents",
-      "status": "Includes laminate-aligned number blocks, enlarged cube-sized slider, adjusted resource windows, revised victory-point window, six rear-flush 1.0 mm arrow ledges recessed 1.5 mm from the front, and a solid window 5-to-6 ramp through the full 2.5 mm thickness. Corrected to the printed-front orientation, the ramp rises from window 5 (left) to window 6 (right) and spans the complete 42.754 mm divider length. Its 8.640 mm horizontal run was explicitly approved to make the ramp shallower than the measured 4.1769 mm 4/5 web. Exported-mesh sections confirm a monotonic rise through the full thickness with no top shelf; probes confirm material below and free space above the slope. A continuous CAD swept-volume check of an 8.5 mm cube found no intersection at three positions along the divider and three normal clearances. Physical cube sliding and structural strength remain unverified. The front-panel build items and embedded preview images on plates 1 and 3 are rotated 180 degrees in-plane around build Z; the rear plate, build order, bed-contact sides, and panel mesh geometry are unchanged. Exported-mesh checks also confirm 65 apertures, six arrow ledges, a 1.0 mm victory-point-window web, and 60.4-61.5 mm² CAD support area per overrun-cube ledge. Transparent-front object 6 in the delivered 3MF has object-specific overrides for 0.10 mm layers, two 0.10 mm top shells (0.20 mm total), top-surface ironing, 90-degree aligned infill, and a 20 mm/s first-layer wall/sparse-infill speed. The project selects Cool Plate; only transparent PLA slot 4's Cool Plate first/normal temperatures are changed to 55 C, within the seller-listed 50-70 C smooth-side PLA range. The 220 C nozzle, 20% part fan, 0% auxiliary fan and calibrated 0.98 filament flow are retained. The selector is project-wide, other filament slot values are preserved, and other plates may need their bed type selected when printed separately. These are saved settings, not sliced toolpaths; surface smoothness and optical clarity are physically unverified. This revision was not sliced; the preceding integrated project was blocked by retraction_distances_when_cut=0. Laminate fit remains physically unverified; photo registration is approximate."
+      "status": "Includes laminate-aligned number blocks, enlarged cube-sized slider, adjusted resource windows, revised victory-point window, six rear-flush 1.0 mm arrow ledges recessed 1.5 mm from the front, and a solid window 5-to-6 ramp through the full 2.5 mm thickness. Corrected to the printed-front orientation, the ramp rises from window 5 (left) to window 6 (right) and spans the complete 42.754 mm divider length. Its 8.640 mm horizontal run was explicitly approved to make the ramp shallower than the measured 4.1769 mm 4/5 web. Exported-mesh sections confirm a monotonic rise through the full thickness with no top shelf; probes confirm material below and free space above the slope. A continuous CAD swept-volume check of an 8.5 mm cube found no intersection at three positions along the divider and three normal clearances. Physical cube sliding and structural strength remain unverified. The front-panel build items and embedded preview images on plates 1 and 3 are rotated 180 degrees in-plane around build Z; the rear panel mesh is unchanged, and its plate-2 build item is recentered to X=425.0 mm so the print bounds fit within X=300-550 mm. Exported-mesh checks also confirm 65 apertures, six arrow ledges, a 1.0 mm victory-point-window web, and 60.4-61.5 mm² CAD support area per overrun-cube ledge. Transparent-front object 6 in the delivered 3MF has object-specific overrides for 0.10 mm layers, two 0.10 mm top shells (0.20 mm total), top-surface ironing, 90-degree aligned infill, and a 20 mm/s first-layer wall/sparse-infill speed. Global bed type remains Textured PEI; only plate 3 (transparent front) overrides its plate type to Cool Plate. The transparent front is mapped to ACE filament slot 1, whose Cool Plate first/normal bed temperatures are 35 C within the manufacturer-stated 30-50 C smooth-side PLA range. Other material slots and plates remain unchanged. Transparent slot 1 has a 230 C nozzle-temperature test candidate within the imported 190-240 C range, 20% part fan, 0% auxiliary fan and calibrated 0.98 flow. OrcaSlicer 2.4.2 successfully generated G-code for all three plates (exit 0; 20 h 36 min 51 s and 189.86 g total). The machine cut-retraction value is corrected from invalid 0 to profile value 18; the rear-panel placement was also corrected after its prior bounds exceeded plate 2. The G-code confirms 35 C normal/first-layer Cool Plate values and 230 C transparent-slot nozzle settings. Support remains disabled, so zero support paths do not establish support-free geometry. Surface smoothness, optical clarity, physical cube fit and laminate fit remain unverified; photo registration is approximate."
     },
     {
       "slug": "butterfly-messer",
@@ -423,26 +426,6 @@
       ],
       "license": "See LICENSE and model-specific source/license documentation; unchanged by migration",
       "status": "Existing files preserved; migration does not certify geometry or slicing"
-    },
-    {
-      "slug": "wedge_100x20x40",
-      "generator": null,
-      "outputs": [
-        "models/wedge_100x20x40.stl"
-      ],
-      "docs": [],
-      "license": "See LICENSE and model-specific source/license documentation; unchanged by migration",
-      "status": "Existing files preserved; migration does not certify geometry or slicing"
-    },
-    {
-      "slug": "zylinder_scheibe_2026_2027",
-      "generator": null,
-      "outputs": [
-        "models/zylinder_scheibe_2026_2027.stl"
-      ],
-      "docs": [],
-      "license": "See LICENSE and model-specific source/license documentation; unchanged by migration",
-      "status": "Existing files preserved; migration does not certify geometry or slicing"
     }
   ],
   "migration": {
@@ -587,9 +570,7 @@
       "models/pfeffermuehle-mahlwerk-einsatz.stl": "f5a7dfd358beadc96fd3fc5de85e5d4000de3f64683411060e448ea91e59f3a4",
       "models/pfosten-stopfen-11-5.3mf": "665eb819ba23c1f1b5b9df413b9b29562a242742391861c8c8d858fbc66e128c",
       "models/pfosten-stopfen-11-5.stl": "8b108703bf495c10c8ef2a382d591c4af120cec40d868c3eddc81a34d3559fb7",
-      "models/waeschespinne-reduzierring-67-50.2.stl": "10524b8c372177daa8a37825138791da3c92a880e41c132708115fbc40eda602",
-      "models/wedge_100x20x40.stl": "f3886a69cdc820cd23faa6340b1ac305e24bba60f853d8f68d4e277ef01f0f98",
-      "models/zylinder_scheibe_2026_2027.stl": "1e99ef4de29ecc9afeaf2978fb90d0c4dad4d375cd7a5c6e2096779cab4c7b5d"
+      "models/waeschespinne-reduzierring-67-50.2.stl": "10524b8c372177daa8a37825138791da3c92a880e41c132708115fbc40eda602"
     },
     "paths": [
       ".github/ISSUE_TEMPLATE/model-request.yml",
@@ -739,8 +720,6 @@
       "models/pfosten-stopfen-11-5.3mf",
       "models/pfosten-stopfen-11-5.stl",
       "models/waeschespinne-reduzierring-67-50.2.stl",
-      "models/wedge_100x20x40.stl",
-      "models/zylinder_scheibe_2026_2027.stl",
       "scripts/arrange_ghouls_grip_bone_plate.py",
       "scripts/audit_chest_support.py",
       "scripts/audit_ghouls_grip_assembly.py",
