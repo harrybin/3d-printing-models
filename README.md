@@ -2,7 +2,7 @@
 
 This repository contains parametric generators, source assets, documentation,
 and printable models for the Anycubic Kobra S1 Combo + ACE Pro (250 × 250 mm
-build plate). `catalog.json` is the authoritative inventory of all 20 catalog
+build plate). `catalog.json` is the authoritative inventory of all 21 catalog
 entries, including historical source and fit-sample projects. Model-specific
 files remain in their existing paths; entries without a maintained preview are
 marked below rather than shown with a substitute image.
@@ -63,6 +63,7 @@ Entries without an image have no suitable maintained preview asset.
 | <img src="docs/images/modellauto-reifen-print-preview.png" alt="Toy-car replacement tire print preview" width="120"> | [`modellauto-reifen`](catalog.json#L362) | [`Print 3MF`](models/modellauto-reifen-print.3mf)<br>[`STL`](models/modellauto-reifen.stl) | PLA replacement tire, 37.2 mm diameter × 26 mm wide. [Measurements](docs/modellauto-reifen-masse.md) |
 | No maintained preview | [`pfeffermuehle-mahlwerk-einsatz`](catalog.json#L375) | [`Print-oriented STL`](models/pfeffermuehle-mahlwerk-einsatz-druckorientiert.stl)<br>[`STL`](models/pfeffermuehle-mahlwerk-einsatz.stl) | Pepper-mill mechanism insert. [Measurements](docs/pfeffermuehle-mahlwerk-einsatz-messungen.md) |
 | <img src="docs/images/pfosten-stopfen-11-5-preview.png" alt="Fence-post cap preview" width="120"> | [`pfosten-stopfen`](catalog.json#L388) | [`3MF`](models/pfosten-stopfen-11-5.3mf)<br>[`STL`](models/pfosten-stopfen-11-5.stl) | 11.5 mm fence-post cap. |
+| <img src="docs/images/sternenbaum-sapin-view-preview.png" alt="Three-size Sternenbaum group preview" width="120"> | [`sternenbaum-sapin`](catalog.json#L414) | [`View 3MF`](models/sternenbaum-sapin-view.3mf)<br>[`Print 3MF`](models/sternenbaum-sapin-print.3mf) | Original plus 80% and 64% height/diameter variants with retained star-membrane thickness and 42 mm LED opening. OrcaSlicer reports 52.0 g support. [Model notes and validation](docs/sternenbaum-sapin.md) |
 | <img src="docs/images/waeschespinne-reduzierring-67-50.2.png" alt="Laundry-line reducer ring preview" width="120"> | [`waeschespinne-reduzierring`](catalog.json#L399) | [`STL`](models/waeschespinne-reduzierring-67-50.2.stl) | Reducer ring for a 67.0 mm sleeve bore and 50.2 mm pole. [Measurements](docs/waeschespinne-reduzierring-masse.md) |
 
 The catalog also records each generator, all output paths, and its status.
