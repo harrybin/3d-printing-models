@@ -269,11 +269,12 @@ If behavior around print constraints, validation policy, or coordinate targeting
   presentation model, never a print layout. For mechanisms, include a plate for
   each meaningful assembly state in the view project.
 - The single complex-project `-print.3mf` must contain the complete BOM, the
-  Anycubic Kobra S1 0.4 mm machine profile, explicit Textured PEI bed selection,
+  Anycubic Kobra S1 0.4 mm machine profile, explicit Cool Plate selection at
+  35 °C (initial and other layers),
   each matching filament/spool profile and object-to-filament mapping, plus
   object-specific overrides for walls, infill, supports, speeds or brim where
   function differs. Neutral geometry-only 3MF files do not satisfy this
-  requirement.
+  requirement. Use standard white PLA unless explicitly requested otherwise.
 - Do not split a complex project's print BOM into separate material/color
   projects. Group parts with the same material and color on shared plates when
   they fit safely; use additional internal plates for bed size, orientation,

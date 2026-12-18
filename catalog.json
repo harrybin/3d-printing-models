@@ -336,6 +336,23 @@
       "status": "Verified 5-variant parametric 3MF-only generator (models/kabelkanal-3-5mm-print.3mf & models/kabelkanal-3-5mm-view.3mf: 4x 242.0 mm + 1x 100.0 mm right-connector, Ø 4.30 mm bore, 3.20 mm compliant rear slot) and OrcaSlicer 2.3.1 slice (0.00 g support)"
     },
     {
+      "slug": "led-diffusor-eckkanal",
+      "generator": "scripts/led_diffusor_eckkanal.py",
+      "outputs": [
+        "models/led-diffusor-eckkanal-print.3mf",
+        "models/led-diffusor-eckkanal-view.3mf"
+      ],
+      "docs": [
+        "docs/led-diffusor-eckkanal-masse-und-pruefung.md",
+        "docs/images/led-diffusor-eckkanal-print-preview.png",
+        "docs/images/led-diffusor-eckkanal-view-preview.png",
+        "docs/images/led-diffusor-eckkanal-print-plate-1-supports.png",
+        "docs/images/led-diffusor-eckkanal-connector-load-path-review.png"
+      ],
+      "license": "MIT; original parametric design, with third-party LED-channel models used only as documented references",
+      "status": "4-segment 880 mm diffuser with paired hidden triangular-key joints; Anycubic PLA White, Cool Plate 35 C, no brim; matching OrcaSlicer slice verified at 59.77 g, 8426 s, 0.00 g support; long slender parts retain bed-adhesion risk; physical fit, joint strength, optical and thermal tests pending"
+    },
+    {
       "slug": "lampe-5",
       "generator": "scripts/lampe_5.py",
       "outputs": [
