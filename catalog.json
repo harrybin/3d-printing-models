@@ -25,6 +25,28 @@
       "status": "One 7.0 mm gold and one 8.0 mm silver rounded cube; sliced with no support extrusion; physical dimensions and finish unverified."
     },
     {
+      "slug": "unimog-coin-concept",
+      "generator": "scripts/unimog_coin_concept.py",
+      "outputs": [
+        "models/unimog-coin-concept-print.3mf",
+        "models/unimog-coin-concept-view.3mf"
+      ],
+      "docs": [
+        "docs/unimog-coin-concept.md",
+        "assets/unimog-relief.blend",
+        "assets/unimog-relief-test.stl.gz",
+        "scripts/blender_unimog_relief.py",
+        "scripts/render_unimog_coin_concept.py",
+        "docs/images/unimog-coin-concept-print-plate-1-supports.png",
+        "docs/images/unimog-coin-concept-print-plate-2-supports.png",
+        "docs/images/unimog-coin-concept-slot-section.png",
+        "docs/images/unimog-coin-concept-print-preview.png",
+        "docs/images/unimog-coin-concept-view-preview.png"
+      ],
+      "license": "MIT",
+      "status": "One-piece green and green-black Unimog-style relief prototypes with round opening and concealed two-cent slot; fit, support removal, function and strength unverified"
+    },
+    {
       "slug": "terraforming-mars-tableau-179mm-loch1-zapfen3",
       "generator": "scripts/fit_terraforming_mars_tableau.py",
       "outputs": [
@@ -251,7 +273,8 @@
       "docs": [
         "docs/butterfly-messer-druckvalidierung.md",
         "docs/butterfly-messer-masse-und-mechanik.md",
-        "docs/butterfly-messer-quellen-und-lizenzen.md"
+        "docs/butterfly-messer-quellen-und-lizenzen.md",
+        "docs/images/butterfly-messer-explosion-en.png"
       ],
       "license": "See LICENSE and model-specific source/license documentation; unchanged by migration",
       "status": "Existing files preserved; migration does not certify geometry or slicing"
@@ -318,20 +341,20 @@
         "docs/ghouls-grip-mechanik-verifikation.md",
         "docs/ghouls-grip-montage-audit.md",
         "docs/ghouls-grip-quellen-und-lizenzen.md",
-        "docs/images/ghouls-grip-explosionszeichnung.png",
-        "docs/images/ghouls-grip-montage-02.png",
-        "docs/images/ghouls-grip-montage-03a.png",
-        "docs/images/ghouls-grip-montage-03b.png",
-        "docs/images/ghouls-grip-montage-04.png",
-        "docs/images/ghouls-grip-montage-05.png",
-        "docs/images/ghouls-grip-montage-06.png",
-        "docs/images/ghouls-grip-montage-07.png",
-        "docs/images/ghouls-grip-montage-08.png",
-        "docs/images/ghouls-grip-montage-09.png",
-        "docs/images/ghouls-grip-montage-10.png",
-        "docs/images/ghouls-grip-montage-11.png",
-        "docs/images/ghouls-grip-montage-12.png",
-        "docs/images/ghouls-grip-montage-bildfolge.png"
+        "docs/images/ghouls-grip-explosionszeichnung-en.png",
+        "docs/images/ghouls-grip-montage-02-en.png",
+        "docs/images/ghouls-grip-montage-03a-en.png",
+        "docs/images/ghouls-grip-montage-03b-en.png",
+        "docs/images/ghouls-grip-montage-04-en.png",
+        "docs/images/ghouls-grip-montage-05-en.png",
+        "docs/images/ghouls-grip-montage-06-en.png",
+        "docs/images/ghouls-grip-montage-07-en.png",
+        "docs/images/ghouls-grip-montage-08-en.png",
+        "docs/images/ghouls-grip-montage-09-en.png",
+        "docs/images/ghouls-grip-montage-10-en.png",
+        "docs/images/ghouls-grip-montage-11-en.png",
+        "docs/images/ghouls-grip-montage-12-en.png",
+        "docs/images/ghouls-grip-montage-bildfolge-en.png"
       ],
       "license": "See LICENSE and model-specific source/license documentation; unchanged by migration",
       "status": "Existing files preserved; migration does not certify geometry or slicing"
