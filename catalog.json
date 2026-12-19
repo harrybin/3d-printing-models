@@ -466,6 +466,24 @@
       ],
       "license": "Derived from user-provided 3MF; original design and license are unspecified, and the repository MIT license does not apply to model contents",
       "status": "Original plus 80% and 64% height/diameter variants; 42 mm x 1.6 mm opening and 20 mm plate gaps. OrcaSlicer 2.5.2 sliced successfully with 52.00 g support; physical LED fit and support removal unverified."
+    },
+    {
+      "slug": "beleuchtete-fotokugel",
+      "generator": "scripts/beleuchtete_fotokugel.py",
+      "outputs": [
+        "models/beleuchtete-fotokugel-print.3mf",
+        "models/beleuchtete-fotokugel-view.3mf"
+      ],
+      "docs": [
+        "docs/beleuchtete-fotokugel-masse-und-provenienz.md",
+        "docs/beleuchtete-fotokugel-druckvalidierung.md",
+        "docs/images/beleuchtete-fotokugel-view-preview.png",
+        "docs/images/beleuchtete-fotokugel-print-preview.png",
+        "docs/images/beleuchtete-fotokugel-backlit-preview.png",
+        "docs/images/beleuchtete-fotokugel-print-plate-1-supports.png"
+      ],
+      "license": "User-supplied photo; publication of the generated 3MFs and previews was authorized. The original photograph and copies must remain local; broader rights are unassessed.",
+      "status": "Single-piece 90 mm hollow sphere; experimental uncalibrated 0.2 mm hardened-steel nozzle settings. A 15-degree support threshold removes measured internal supports but leaves almost all overhangs unsupported; Anycubic reports an unresolved exclude-triangles error. Not verified for printing; LED fit and light transmission remain unverified."
     }
   ],
   "migration": {

@@ -2,7 +2,7 @@
 
 This repository contains parametric generators, source assets, documentation,
 and printable models for the Anycubic Kobra S1 Combo + ACE Pro (250 × 250 mm
-build plate). `catalog.json` is the authoritative inventory of all 21 catalog
+build plate). `catalog.json` is the authoritative inventory of all 24 catalog
 entries, including historical source and fit-sample projects. Model-specific
 files remain in their existing paths; entries without a maintained preview are
 marked below rather than shown with a substitute image.
@@ -44,6 +44,7 @@ Entries without an image have no suitable maintained preview asset.
 
 | Preview | Catalog entry | Model files | Notes and documentation |
 |---|---|---|---|
+| <img src="docs/images/beleuchtete-fotokugel-view-preview.png" alt="Illuminated photo sphere view-project preview" width="120"> | [`beleuchtete-fotokugel`](catalog.json) | [`View 3MF`](models/beleuchtete-fotokugel-view.3mf)<br>[`Print 3MF`](models/beleuchtete-fotokugel-print.3mf) | One-piece 90 mm white-PLA lithophane sphere; experimental, uncalibrated 0.2 mm hardened-steel profile. **Not print-ready:** almost no support, unverified overhangs and an unresolved slicer diagnostic. [Backlit preview](docs/images/beleuchtete-fotokugel-backlit-preview.png) · [Dimensions and provenance](docs/beleuchtete-fotokugel-masse-und-provenienz.md) · [Print validation](docs/beleuchtete-fotokugel-druckvalidierung.md) |
 | <img src="docs/images/unimog-coin-concept-view-preview.png" alt="Green and green-black Unimog relief prototypes" width="120"> | [`unimog-coin-concept`](docs/unimog-coin-concept.md) | [`View 3MF`](models/unimog-coin-concept-view.3mf)<br>[`Print 3MF`](models/unimog-coin-concept-print.3mf) | One-piece relief variants with round opening and concealed experimental two-cent slot; **not a verified functional bottle opener**. |
 | <img src="docs/images/terraforming-mars-tableau-179mm-loch1-zapfen3-preview.png" alt="Terraforming Mars fit revision preview" width="120"> | [`terraforming-mars-tableau-179mm-loch1-zapfen3`](catalog.json#L12) | [`3MF`](models/terraforming-mars-tableau-179mm-loch1-zapfen3.3mf) | User-selected 3.0 mm blind sockets / 2.6 mm pins; full-table fit remains unverified. [Measurements and provenance](docs/terraforming-mars-tableau.md) |
 | <img src="docs/images/terraforming-mars-tableau-179mm-preview.png" alt="Terraforming Mars scaled source preview" width="120"> | [`terraforming-mars-tableau-179mm-source`](catalog.json#L34) | [`3MF`](models/terraforming-mars-tableau-179mm.3mf) | Historical 179 mm scaled source revision. [Model notes](docs/terraforming-mars-tableau.md) |
