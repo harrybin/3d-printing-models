@@ -9,6 +9,28 @@
   },
   "models": [
     {
+      "slug": "unimog-coin-concept",
+      "generator": "scripts/unimog_coin_concept.py",
+      "outputs": [
+        "models/unimog-coin-concept-print.3mf",
+        "models/unimog-coin-concept-view.3mf"
+      ],
+      "docs": [
+        "docs/unimog-coin-concept.md",
+        "assets/unimog-relief.blend",
+        "assets/unimog-relief-test.stl.gz",
+        "scripts/blender_unimog_relief.py",
+        "scripts/render_unimog_coin_concept.py",
+        "docs/images/unimog-coin-concept-print-plate-1-supports.png",
+        "docs/images/unimog-coin-concept-print-plate-2-supports.png",
+        "docs/images/unimog-coin-concept-slot-section.png",
+        "docs/images/unimog-coin-concept-print-preview.png",
+        "docs/images/unimog-coin-concept-view-preview.png"
+      ],
+      "license": "MIT",
+      "status": "One-piece green and green-black Unimog-style relief prototypes with round opening and concealed two-cent slot; fit, support removal, function and strength unverified"
+    },
+    {
       "slug": "terraforming-mars-tableau-179mm-loch1-zapfen3",
       "generator": "scripts/fit_terraforming_mars_tableau.py",
       "outputs": [
