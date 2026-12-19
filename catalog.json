@@ -432,6 +432,23 @@
       ],
       "license": "See LICENSE and model-specific source/license documentation; unchanged by migration",
       "status": "Existing files preserved; migration does not certify geometry or slicing"
+    },
+    {
+      "slug": "sternenbaum-sapin",
+      "generator": "scripts/create_sternenbaum_sapin.py",
+      "outputs": [
+        "models/sternenbaum-sapin-view.3mf",
+        "models/sternenbaum-sapin-print.3mf"
+      ],
+      "docs": [
+        "docs/sternenbaum-sapin.md",
+        "docs/sternenbaum-sapin-validation.json",
+        "docs/images/sternenbaum-sapin-view-preview.png",
+        "docs/images/sternenbaum-sapin-print-preview.png",
+        "docs/images/sternenbaum-sapin-print-plate-1-supports.png"
+      ],
+      "license": "Derived from user-provided 3MF; original design and license are unspecified, and the repository MIT license does not apply to model contents",
+      "status": "Original plus 80% and 64% height/diameter variants; 42 mm x 1.6 mm opening and 20 mm plate gaps. OrcaSlicer 2.5.2 sliced successfully with 52.00 g support; physical LED fit and support removal unverified."
     }
   ],
   "migration": {

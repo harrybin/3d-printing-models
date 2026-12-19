@@ -1,0 +1,207 @@
+{
+  "source": {
+    "path": "model-sources/sternenbaum-sapin-source.3mf",
+    "provenance": "User-provided 3MF; designer, copyright and license metadata are blank."
+  },
+  "printProject": {
+    "path": "models\\sternenbaum-sapin-print.3mf",
+    "sha256": "ec13300287bcd427a958b9f3dbffde3ad57189bc67bff5e7a07e66138e882e06",
+    "modifiedAtUtc": "2026-12-01T23:08:31.860622+00:00"
+  },
+  "method": {
+    "heightFactors": [
+      1.0,
+      0.8,
+      0.64
+    ],
+    "overallDiameterFactors": [
+      1.0,
+      0.8,
+      0.64
+    ],
+    "openingDiameterMm": 42.0,
+    "preservedOpeningDepthMm": 1.6,
+    "bottomEdgeTreatment": "No new rounding; original mesh edge profile preserved.",
+    "wallTreatment": "Original radial material thickness retained along the cone and star membranes; the tip is locally solid and the LED-opening ring is narrower.",
+    "solidTipStartsAtSourceHeightMm": 127.8,
+    "printer": "Anycubic Kobra S1 0.4 nozzle",
+    "process": "0.16mm Standard @Anycubic Kobra S1 0.4 nozzle",
+    "filament": "Anycubic PLA @Anycubic Kobra S1 0.4 nozzle",
+    "bed": "Cool Plate at 35 C",
+    "layerHeightMm": 0.16,
+    "seamPosition": "random",
+    "ironing": "top",
+    "supports": "tree(auto), enabled, top/bottom Z distance 0.16 mm"
+  },
+  "slicer": "OrcaSlicer 2.5.2",
+  "slice": {
+    "status": "verified",
+    "gcodePath": "build\\sternenbaum-thickness-orca-output\\plate_1.gcode",
+    "estimatedPrintTimeSeconds": 22382.818,
+    "filamentUsageGrams": 107.4868,
+    "filamentUsageMillimeters": 36038.55,
+    "filamentUsageCubicMillimeters": 86682.862,
+    "supportFilamentMillimeters": 17435.099269997052,
+    "supportFilamentGrams": 52.0011,
+    "supportFilamentCubicMillimeters": 41936.331,
+    "supportPathPresent": 1,
+    "modelFilamentGrams": 55.4857,
+    "modelFilamentCubicMillimeters": 44746.532,
+    "layerCount": 842,
+    "warnings": [
+      "The isolated Orca data directory reported missing vendor mapping for the named process preset; actual G-code settings were inspected."
+    ]
+  },
+  "physicalLedFit": "Not physically tested; mesh dimensions only.",
+  "trees": [
+    {
+      "name": "Sternenbaum original 100%",
+      "scaleFactor": 1.0,
+      "heightMm": 134.829986,
+      "widthMm": 71.998001,
+      "volumeMm3": 22904.85717289406,
+      "watertight": true,
+      "eulerNumber": -20,
+      "openingDiametersMm": {
+        "z_0.5_mm": 41.99675050843389,
+        "z_1.0_mm": 41.996454453858775,
+        "z_1.5_mm": 41.99919929128025,
+        "z_1.6_mm": 42.0001391357634
+      },
+      "openingDepthMm": 1.6,
+      "rimWidthAtZ0_5Mm": 14.874033418353328,
+      "lowerShellWallMinSectionMm": 1.4431020150944676,
+      "placedBoundsMm": [
+        [
+          17.000298,
+          89.000298,
+          0.0
+        ],
+        [
+          88.998299,
+          160.998299,
+          134.829986
+        ]
+      ]
+    },
+    {
+      "name": "Sternenbaum 80%",
+      "scaleFactor": 0.8,
+      "heightMm": 107.863991,
+      "widthMm": 57.598303,
+      "volumeMm3": 13706.061249851393,
+      "watertight": true,
+      "eulerNumber": -20,
+      "openingDiametersMm": {
+        "z_0.5_mm": 41.99427205479914,
+        "z_1.0_mm": 41.994028453181,
+        "z_1.5_mm": 41.998512451513804,
+        "z_1.6_mm": 41.99997635913587
+      },
+      "openingDepthMm": 1.6,
+      "rimWidthAtZ0_5Mm": 7.698945624647248,
+      "lowerShellWallMinSectionMm": 1.4434998133540589,
+      "placedBoundsMm": [
+        [
+          109.200148,
+          96.200146,
+          0.0
+        ],
+        [
+          166.79845,
+          153.798449,
+          107.863991
+        ]
+      ]
+    },
+    {
+      "name": "Sternenbaum 64%",
+      "scaleFactor": 0.64,
+      "heightMm": 86.291191,
+      "widthMm": 46.078542,
+      "volumeMm3": 7841.338184675352,
+      "watertight": true,
+      "eulerNumber": -20,
+      "openingDiametersMm": {
+        "z_0.5_mm": 41.994089622433705,
+        "z_1.0_mm": 41.994009163613775,
+        "z_1.5_mm": 41.99852634980082,
+        "z_1.6_mm": 41.99998130655368
+      },
+      "openingDepthMm": 1.6,
+      "rimWidthAtZ0_5Mm": 1.9594664309543255,
+      "lowerShellWallMinSectionMm": 1.4431408905328276,
+      "placedBoundsMm": [
+        [
+          186.960028,
+          101.960026,
+          0.0
+        ],
+        [
+          233.03857,
+          148.038568,
+          86.291191
+        ]
+      ]
+    }
+  ],
+  "plateLayout": {
+    "plateSizeMm": [
+      250.0,
+      250.0
+    ],
+    "treeCentersMm": [
+      [
+        53.0,
+        125.0
+      ],
+      [
+        138.0,
+        125.0
+      ],
+      [
+        210.0,
+        125.0
+      ]
+    ],
+    "allObjectsFit": true,
+    "objectsOverlap": false
+  },
+  "sourcePresetNote": "The source project referenced a Kobra S1 h-steel machine preset that is not installed here; the generated project uses the installed standard Kobra S1 0.4 mm brass-nozzle preset.",
+  "starMembraneValidation": {
+    "method": "Sample radial mesh sections and nearest non-support G-code extrusion at representative corresponding star points.",
+    "sampledPoints": [
+      10,
+      10,
+      9
+    ],
+    "coveredPoints": [
+      10,
+      10,
+      9
+    ],
+    "oneSkippedReason": "At one 64% sample the snapped slice plane crossed four boundaries, so it was excluded rather than treated as a two-boundary membrane.",
+    "representativeThicknessMm": [
+      0.4632,
+      0.4633,
+      0.4633
+    ],
+    "outerWallLineWidthMm": 0.42,
+    "wallGenerator": "classic",
+    "detectThinWall": false,
+    "originalMeshSectionZRangeMm": [
+      2,
+      127
+    ],
+    "sourceAngularSamples": 360,
+    "sectionStepMm": 1,
+    "boundaryCountMismatches": [
+      0,
+      0
+    ],
+    "maxAbsoluteDeviationFourBoundarySampleMm": [
+      0.024,
+      0.051
+    ]
+  }
+}
