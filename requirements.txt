@@ -1,1 +1,3 @@
 harrybin-printforge @ git+https://github.com/harrybin/3d-printing.git@v1.0.1
+# 4.0.0 produces invalid intermediate meshes in existing model regressions.
+manifold3d==3.5.5

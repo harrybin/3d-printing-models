@@ -44,3 +44,8 @@ Use `printforge verify-catalog . --migration` for original asset hashes.
 The migration check is historical evidence, not a restriction on intentional
 future model edits. Run the model regression suite separately after bootstrap;
 successful integrity verification does not certify print readiness.
+
+The engine leaves its geometry dependencies unconstrained. This catalog pins
+`manifold3d` to 3.5.5: version 4.0.0 produced invalid intermediate meshes in
+the Ghoul's Grip, skull and Sternenbaum regression tests. Updating that pin
+requires running the complete model regression suite.
