@@ -9,6 +9,22 @@
   },
   "models": [
     {
+      "slug": "terraforming-mars-resource-cubes",
+      "generator": "scripts/terraforming_mars_resource_cubes.py",
+      "outputs": [
+        "models/terraforming-mars-resource-cubes-print.3mf",
+        "models/terraforming-mars-resource-cubes-view.3mf"
+      ],
+      "docs": [
+        "docs/terraforming-mars-resource-cubes.md",
+        "docs/images/terraforming-mars-resource-cubes-print-preview.png",
+        "docs/images/terraforming-mars-resource-cubes-view-preview.png",
+        "docs/images/terraforming-mars-resource-cubes-print-plate-1-supports.png"
+      ],
+      "license": "MIT",
+      "status": "One 7.0 mm gold and one 8.0 mm silver rounded cube; sliced with no support extrusion; physical dimensions and finish unverified."
+    },
+    {
       "slug": "unimog-coin-concept",
       "generator": "scripts/unimog_coin_concept.py",
       "outputs": [
