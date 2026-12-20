@@ -226,6 +226,10 @@ If behavior around print constraints, validation policy, or coordinate targeting
   files.
 - Prefer separately printed, keyed color bodies over purge-heavy in-place
   multicolor when assembly, strength, and appearance remain acceptable.
+- Design connections between parts to be visually concealed wherever feasible,
+  including fasteners and joining features; minimize unavoidable seams.
+  Use a visible connection only when a concealed one is not feasible, explain
+  why, and seek user approval before changing the intended appearance.
 - Standard 3D-printing filament used as raw hinge/retainer wire is always
   `1.75 mm ± 0.02 mm` in diameter (`1.73–1.77 mm`). Because multi-wall (especially
   5-wall / 100%-infill) FDM parts shrink inner hole perimeters inward by `0.3–0.5 mm`
