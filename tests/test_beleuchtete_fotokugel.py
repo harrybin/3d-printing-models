@@ -3,11 +3,13 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
 import numpy as np
 import trimesh
 from PIL import Image
 
+from scripts.audit_beleuchtete_fotokugel_verbindung import insertion_intersections
 from scripts.beleuchtete_fotokugel import (
     COMPATIBLE_FILAMENT_SETTINGS_ID,
     COMPATIBLE_PRINTER_SETTINGS_ID,
@@ -29,6 +31,7 @@ from scripts.beleuchtete_fotokugel import (
     simulate_transmitted_brightness,
     write_view_project,
 )
+from scripts.beleuchtete_fotokugel_verbindung import split_with_tongue_and_groove
 
 
 class IlluminatedPhotoSphereTests(unittest.TestCase):
@@ -66,6 +69,88 @@ class IlluminatedPhotoSphereTests(unittest.TestCase):
         self.assertGreater(shell.volume, 0)
         self.assertAlmostEqual(shell.bounds[0, 2], 0.0, places=2)
         self.assertGreater(shell.bounds[1, 2], 89.0)
+
+    def test_concealed_tongue_and_groove_preserves_image_and_allows_insertion(self):
+        luminance = np.full((32, 48), 128, dtype=np.uint8)
+        with patch("scripts.beleuchtete_fotokugel.BASE_WALL_MM", 1.2):
+            shell, _ = build_spherical_shell(
+                luminance, latitude_steps=48, longitude_steps=96
+            )
+        front, back = split_with_tongue_and_groove(shell)
+
+        self.assertTrue(front.is_watertight)
+        self.assertTrue(back.is_watertight)
+        self.assertEqual(len(front.split()), 1)
+        self.assertEqual(len(back.split()), 1)
+        samples = insertion_intersections(front, back, steps=8)
+        self.assertEqual(len(samples), 8)
+        for offset, volume in samples:
+            self.assertLess(volume, 0.01, f"offset {offset}")
+
+        unmodified_front = trimesh.boolean.intersection(
+            (
+                shell,
+                trimesh.creation.box(
+                    extents=(110, 55, 110),
+                    transform=trimesh.transformations.translation_matrix(
+                        (0, -27.5, 45)
+                    ),
+                ),
+            ),
+            engine="manifold",
+        )
+        unmodified_back = trimesh.boolean.intersection(
+            (
+                shell,
+                trimesh.creation.box(
+                    extents=(110, 55, 110),
+                    transform=trimesh.transformations.translation_matrix(
+                        (0, 27.5, 45)
+                    ),
+                ),
+            ),
+            engine="manifold",
+        )
+        for original, candidate in ((unmodified_front, front), (unmodified_back, back)):
+            self.assertLess(
+                trimesh.boolean.difference((original, candidate), engine="manifold").volume,
+                0.01,
+            )
+            added = trimesh.boolean.difference((candidate, original), engine="manifold")
+            self.assertGreater(added.volume, 0)
+            self.assertGreaterEqual(added.bounds[0, 2], 5.99)
+            self.assertLessEqual(added.bounds[1, 2], 84.01)
+            vertices = added.vertices
+            radii = np.linalg.norm(vertices - np.array((0, 0, 45)), axis=1)
+            self.assertLessEqual(float(radii.max()), 45.001)
+            image_latitudes = np.abs(vertices[:, 2] - 45) <= 45 * np.sin(np.deg2rad(38))
+            image_longitudes = np.abs(vertices[:, 0]) <= (
+                -vertices[:, 1] * np.tan(np.deg2rad(55))
+            )
+            self.assertFalse(np.any(image_latitudes & (vertices[:, 1] < 0) & image_longitudes))
+
+        for x, expect_solid in ((40.7, True), (42.5, False)):
+            probe = trimesh.creation.box(extents=(0.2, 0.2, 0.2))
+            probe.apply_translation((x, -1, 45))
+            volume = trimesh.boolean.intersection((front, probe), engine="manifold").volume
+            if expect_solid:
+                self.assertGreater(volume, 0.007)
+            else:
+                self.assertLess(volume, 0.0001)
+
+    def test_tongue_and_groove_clearance_is_adjustable_and_bounded(self):
+        with patch("scripts.beleuchtete_fotokugel.BASE_WALL_MM", 1.2):
+            shell, _ = build_spherical_shell(
+                np.full((32, 48), 128, dtype=np.uint8),
+                latitude_steps=48,
+                longitude_steps=96,
+            )
+        tight = split_with_tongue_and_groove(shell, radial_clearance_mm=0.1)
+        loose = split_with_tongue_and_groove(shell, radial_clearance_mm=0.6)
+        self.assertGreater(tight[0].volume, loose[0].volume)
+        self.assertGreater(tight[1].volume, loose[1].volume)
+        with self.assertRaises(ValueError):
+            split_with_tongue_and_groove(shell, radial_clearance_mm=0.05)
 
     def test_backlit_preview_keeps_the_photo_top_upright(self):
         luminance = np.zeros((64, 96), dtype=np.uint8)
