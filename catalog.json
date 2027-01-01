@@ -500,6 +500,23 @@
       ],
       "license": "User-supplied photo; publication of the generated 3MFs and previews was authorized. The original photograph and copies must remain local; broader rights are unassessed.",
       "status": "Single-piece 90 mm hollow sphere; experimental uncalibrated 0.2 mm hardened-steel nozzle settings. A 15-degree support threshold removes measured internal supports but leaves almost all overhangs unsupported; Anycubic reports an unresolved exclude-triangles error. Not verified for printing; LED fit and light transmission remain unverified."
+    },
+    {
+      "slug": "tortenhauben-clip",
+      "generator": "scripts/tortenhauben_clip.py",
+      "outputs": [
+        "models/tortenhauben-clip-print.3mf",
+        "models/tortenhauben-clip-view.3mf"
+      ],
+      "docs": [
+        "docs/tortenhauben-clip.md",
+        "scripts/render_tortenhauben_clip.py",
+        "docs/images/tortenhauben-clip-presentation.png",
+        "docs/images/tortenhauben-clip-print-preview.png",
+        "docs/images/tortenhauben-clip-view-preview.png"
+      ],
+      "license": "Reconstructed from user-provided photos; no third-party model used. Rights in the original product design are unspecified.",
+      "status": "Provisional upright test-fit replacement with reinforced tab roots, rounded corners and grip grooves. The slicer reported tree-support errors; print readiness, mating fit, fatigue life and carrying strength are unverified."
     }
   ],
   "migration": {
