@@ -14,6 +14,7 @@ scripts/genai_mesh_postprocess.py
 scripts/make_contact_sheet.py
 scripts/mesh_kit.py
 scripts/mesh_tool.py
+scripts/print_audit.py
 scripts/render_3mf_previews.py
 scripts/render_gcode_preview.py
 scripts/sdf_blend.py

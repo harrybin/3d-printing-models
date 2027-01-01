@@ -138,3 +138,22 @@ Contact sheet of the reference photo for `models/butterfly-messer-view.3mf`, `mo
 | Tile | Original file | Evidence / perspective |
 | ---: | --- | --- |
 | 00 | 01-referenz-balisong.png | Classic skeletonized stainless-steel butterfly knife (closed & locked at the top on a black case, open with T-latch at the bottom) |
+
+## tortenhauben-clip-referenzfotos-index.png
+
+Numbered user-provided reference photos for the provisional replacement clip
+(`scripts/tortenhauben_clip.py`, dimensions and limits:
+`docs/tortenhauben-clip.md`).
+
+| Tile | Original file | Evidence |
+| ---: | --- | --- |
+| 00 | PXL_20261226_193137430.jpg | Dark clip viewed upright; inner spring features and broken noses |
+| 01 | PXL_20261230_122930474.jpg | Blue clip; 22.96 mm caliper reading and user-identified nose |
+| 02 | PXL_20261230_122940796.jpg | 24.86 mm caliper reading; contact surfaces uncertain |
+| 03 | PXL_20261226_193126937.jpg | Blue and dark clip pieces in profile |
+| 04 | PXL_20261230_122840207.jpg | 11.64 mm caliper reading across clip features |
+| 05 | PXL_20261226_193205847.jpg | Clip mounted on the cake-cover rim |
+| 06 | PXL_20261230_122821674.jpg | 17.33 mm caliper reading; feature assignment provisional |
+| 07 | PXL_20261226_193213178.jpg | Clip and mating cover rim in profile |
+| 08 | PXL_20261230_122858019.jpg | 11.10 mm caliper reading; feature assignment provisional |
+| 09 | PXL_20261230_122712539.jpg | Additional clip caliper view |
